@@ -22,7 +22,20 @@
           <input id="task-input" name="task" type="text" placeholder="What needs to be done?" maxlength="120" required>
           <button type="submit">Add task</button>
         </form>
-
+        <section class="dashboard-stats">
+          <div class="stat-card">
+            <h3>Total Tasks</h3>
+            <p id="total-count">0</p>
+          </div>
+          <div class="stat-card">
+            <h3>Completed Tasks</h3>
+            <p id="completed-count">0</p>
+          </div>
+          <div class="stat-card">
+            <h3>Pending Tasks</h3>
+            <p id="pending-count">0</p>
+          </div>
+        </section>
         <div class="task-meta">
           <p id="task-count">0 tasks</p>
           <button id="clear-completed" type="button">Clear completed</button>
