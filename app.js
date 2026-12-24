@@ -69,10 +69,12 @@ function renderTasks() {
   const remaining = tasks.filter((task) => !task.completed).length;
   count.textContent = `${remaining} ${remaining === 1 ? "task" : "tasks"} remaining`;
   clearCompleted.disabled = !tasks.some((task) => task.completed);
-}
-document.querySelector("#total-count").textContent = tasks.length;
-document.querySelector("#completed-count").textContent = tasks.filter(t => t.completed).length;
-document.querySelector("#pending-count").textContent = tasks.filter(t => !t.completed).length;
+}  clearCompletedBtn.disabled = completedCount === 0;
+  document.querySelector("#total-count").textContent = tasks.length;
+  document.querySelector("#completed-count").textContent = tasks.filter(t => t.completed).length;
+  document.querySelector("#pending-count").textContent = tasks.filter(t => !t.completed).length;
+};
+
 form.addEventListener("submit", (event) => {
   event.preventDefault();
 
