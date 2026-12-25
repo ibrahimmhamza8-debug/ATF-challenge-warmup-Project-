@@ -72,12 +72,12 @@ clearCompleted.disabled = !tasks.some((task) => task.completed);
   document.querySelector("#total-count").textContent = tasks.length;
   document.querySelector("#completed-count").textContent = tasks.filter(t => t.completed).length;
   document.querySelector("#pending-count").textContent = tasks.filter(t => !t.completed).length;
-};earCompleted.disabled = !tasks.some((task) => task.completed);
-}
+};clearCompleted.disabled = !tasks.some((task) => task.completed);
+//}
 
   
 
-};
+//};
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
