@@ -1,8 +1,10 @@
+
 function renderTasks() {
   list.replaceChildren();
 
   tasks.forEach((task) => {
     const item = template.content.firstElementChild.cloneNode(true);
+
     item.dataset.id = task.id;
     item.classList.toggle("completed", task.completed);
 
@@ -25,6 +27,7 @@ function renderTasks() {
 
     item.querySelector(".edit-task").addEventListener("click", () => {
       const nextTitle = window.prompt("Edit task", task.title);
+
       if (nextTitle === null) return;
 
       const trimmedTitle = nextTitle.trim();
@@ -36,9 +39,7 @@ function renderTasks() {
     });
 
     item.querySelector(".delete-task").addEventListener("click", () => {
-      tasks = tasks.filter(
-        candidate => candidate.id !== task.id
-      );
+      tasks = tasks.filter(candidate => candidate.id !== task.id);
       saveTasks();
       renderTasks();
     });
@@ -51,14 +52,14 @@ function renderTasks() {
   count.textContent =
     `${remaining} ${remaining === 1 ? "task" : "tasks"} remaining`;
 
-  clearCompleted.disabled =
-    !tasks.some(task => task.completed);
+  clearCompleted.disabled = !tasks.some(task => task.completed);
 
   document.querySelector("#total-count").textContent = tasks.length;
 
   document.querySelector("#completed-count").textContent =
     tasks.filter(task => task.completed).length;
 
-  document.querySelector("#pending-count").textContent =
-    remaining;
+  document.querySelector("#pending-count").textCont
+    ent = remaining;
 }
+
