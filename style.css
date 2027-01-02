@@ -11,3 +11,20 @@ h1{font-size:42px;margin:6px 0}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
 .stat-card{background:#fff;border-radius:18px;padding:20px 10px;text-align:center;box-shadow:0 8px 24px #0002}
 body.dark .stat-card{background:#151f3d}
+.task-form{display:flex;gap:10px}
+.task-form input{flex:1;min-width:0;padding:16px;border-radius:14px;border:1px solid #cbd5e1;font-size:16px}
+body.dark .task-form input{background:#151f3d;color:#fff;border-color:#334155}
+.task-form button{background:#818cf8;color:#fff;border:0;border-radius:14px;padding:0 22px;font-weight:bold;cursor:pointer}
+.list-header{display:flex;justify-content:space-between;align-items:center;margin-top:28px}
+.task-list{list-style:none;padding:0;margin:0}
+.task-item{display:flex;align-items:center;gap:12px;background:#fff;border-radius:16px;padding:16px;margin-bottom:10px}
+body.dark .task-item{background:#151f3d}
+.task-title{flex:1;overflow-wrap:anywhere}
+.task-item.completed .task-title{text-decoration:line-through;opacity:.55}
+.task-checkbox{width:22px;height:22px}
+.task-actions{display:flex;gap:12px}
+.edit-task,.delete-task{background:none;border:0;font-weight:bold;cursor:pointer}
+.edit-task{color:#818cf8}
+.delete-task{color:#fb7185}
+.clear-completed{margin-top:16px;padding:12px 18px;border-radius:12px;background:transparent;color:inherit;cursor:pointer}
+@media(max-width:560px){h1{font-size:34px}.task-form{flex-direction:column}.task-form button{padding:16px}}
