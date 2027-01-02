@@ -9,30 +9,24 @@
 <body>
 <main class="app">
 <header class="app-header">
-<div>
-<p class="eyebrow">ATF CHALLENGE</p>
-<h1>TaskSecure</h1>
-<p class="subtitle">Stay organized. Stay secure.</p>
-</div>
+<div><p class="eyebrow">ATF CHALLENGE</p><h1>TaskSecure</h1><p class="subtitle">Stay organized. Stay secure.</p></div>
 <button id="theme-toggle" class="theme-toggle" type="button">🌙</button>
 </header>
-
 <section class="stats">
 <div class="stat-card"><span id="total-count">0</span><small>Total Tasks</small></div>
 <div class="stat-card"><span id="completed-count">0</span><small>Completed</small></div>
 <div class="stat-card"><span id="pending-count">0</span><small>Pending</small></div>
 </section>
-
 <form id="task-form" class="task-form">
 <input id="task-input" type="text" placeholder="Add a new task..." maxlength="120" autocomplete="off">
 <button type="submit">Add Task</button>
 </form>
-
-<div class="list-header">
-<h2>My Tasks</h2>
-<span id="task-count">0 tasks</span>
-</div>
-
+<div class="list-header"><h2>My Tasks</h2><span id="task-count">0 tasks</span></div>
 <ul id="task-list" class="task-list"></ul>
-
-<button id="clear-completed" class="clear-completed" type
+<button id="clear-completed" class="clear-completed" type="button">Clear Completed</button>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
