@@ -28,3 +28,5 @@ body.dark .task-item{background:#151f3d}
 .delete-task{color:#fb7185}
 .clear-completed{margin-top:16px;padding:12px 18px;border-radius:12px;background:transparent;color:inherit;cursor:pointer}
 @media(max-width:560px){h1{font-size:34px}.task-form{flex-direction:column}.task-form button{padding:16px}}
+.stat-card span{display:block;font-size:30px;font-weight:bold}
+.stat-card small{opacity:.7}
